@@ -1,0 +1,7 @@
+job_title,skills,location
+Java Developer,"java, OOP, DSA, Springboot, Maven, RestAPI,Git, Docker, Microservices, MySQL",Chennai
+Backend Developer,"Python, Node.js, Django, Flask, SQL, NoSQL, RestAPI, JSON, Docker, GIT",Bangalore
+Frontend Developer,"HTML, Javascript, CSS, Reactjs,UI/UX, API integration",Pune
+Data Engineer,"Big data, ETL, Data pipelines, Python, SQL, Apache spark, Hadoop, Snowflake, Kafka, AWS",Bangalore
+Data Analyst,"Python, PowerBI, Tableau, DAX, Pandas, Numpy, Matplotlib",Pune
+Data scientist,"Python, Machine Learning, Pandas, Numpy, Scikit-learn, TensorFlow, NLP, Computer vision, Jupyter Notebook, GIT",Chennai
